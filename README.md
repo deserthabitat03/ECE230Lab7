@@ -13,7 +13,12 @@ In this lab you've learned the basics of number theory as it relates to subtract
 
 ## Names
 
+Seth Walowski
+Will White
+
 ## Summary
+
+In this lab we practiced using ones and twos compliments to perform basic arithmetic. We used our full adders from the last project to add together two 4-bit numbers in ones compliment to represent positive and negative numbers. We also used these full adders to convert 8-bit values into twos-compliment.
 
 ## Lab Questions
 
@@ -26,4 +31,6 @@ This difference is between the carry out of the adder, and the borrow of the sub
 It requires an entire new round of addition after the original addition to add the end around carry. 
 
 ### 3 - What is the edge case and problem with Two’s Complement number representation?
+
+The edge case with two-compliment representation is where one more negative number can be represented than positive numbers. This can cause an overflow if not accounted for. For example, an 8-bit system in twos-compliment represents a range from -128 to +127. We cannot convert from -128 to +128 in an 8-bit twos-compliment system.
 
